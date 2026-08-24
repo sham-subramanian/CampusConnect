@@ -7,7 +7,7 @@ export default function Home() {
         const fetchJobs = async() =>{
             try{
             const response = await axios.get(
-                "http://localhost:5000/api/jobs"
+                "https://campusconnect-em8s.onrender.com/api/jobs"
             );
             console.log(response.data);
             setJobs(response.data.jobs);
@@ -21,7 +21,7 @@ export default function Home() {
         const token = localStorage.getItem("token");
         try{
         const response = await axios.post(
-            `http://localhost:5000/api/applications/apply/${jobId}`,
+            `https://campusconnect-em8s.onrender.com/api/applications/apply/${jobId}`,
             {},
             {
                 headers:{

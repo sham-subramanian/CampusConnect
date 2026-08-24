@@ -12,7 +12,7 @@ export default function EditJob(){
         const fetchjob =async ()=>{
         try{
             const response = await axios.get(
-                `http://localhost:5000/api/jobs/${id}`
+                `https://campusconnect-em8s.onrender.com/api/jobs/${id}`
             );
             setTitle(response.data.title);
             setCompany(response.data.company);
@@ -33,7 +33,7 @@ export default function EditJob(){
         const token = localStorage.getItem("token");
         try{
             const response = await axios.put(
-                `http://localhost:5000/api/jobs/${id}`,
+                `https://campusconnect-em8s.onrender.com/api/jobs/${id}`,
                 {
                     title,
                     company,

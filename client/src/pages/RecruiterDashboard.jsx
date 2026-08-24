@@ -12,7 +12,7 @@ export default function RecruiterDashboard(){
                 try{
                 const token = localStorage.getItem("token");
                 const response = await axios.get(
-                    "http://localhost:5000/api/jobs/my-jobs",
+                    "https://campusconnect-em8s.onrender.com/api/jobs/my-jobs",
                     {
                         headers:{
                             Authorization:`Bearer ${token}`
@@ -31,7 +31,7 @@ export default function RecruiterDashboard(){
             const token = localStorage.getItem("token");
             try{
                 const response = await axios.get(
-                    `http://localhost:5000/api/applications/job/${jobId}`,
+                    `https://campusconnect-em8s.onrender.com/api/applications/job/${jobId}`,
                     {
                         headers:{
                             Authorization:`Bearer ${token}`
@@ -48,7 +48,7 @@ export default function RecruiterDashboard(){
         const token = localStorage.getItem("token");
         try{
             const response = await axios.delete(
-                `http://localhost:5000/api/jobs/${jobId}`,
+                `https://campusconnect-em8s.onrender.com/api/jobs/${jobId}`,
                 {
                 headers:{
                     Authorization:`Bearer ${token}`

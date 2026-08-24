@@ -14,7 +14,7 @@ export default function CreateJob() {
         const token = localStorage.getItem("token");
         try{
             const response = await axios.post(
-                "http://localhost:5000/api/jobs/create",
+                "https://campusconnect-em8s.onrender.com/api/jobs/create",
                 {
                     title,
                     company,
