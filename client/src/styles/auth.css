@@ -1,0 +1,165 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    padding-bottom: 15px;
+}
+.auth-card {
+    display: flex;
+    width: 500px;
+    max-width: 90%;
+    border: none;
+    padding: 40px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 0  8px inset lightgrey;
+}
+
+@media (max-width: 768px) {
+    .register-form{
+        width: 90%;
+        padding: 25px;
+    }
+    .auth-card h1{
+        font-size: 30px;
+    }
+    .input-bar,select,.form button{
+        padding: 12px;
+    }
+}
+
+@media (max-width:480px ) {
+    .register-form{
+        width: 95%;
+        padding: 20PX;
+    }
+    .auth-card h1{
+        font-size: 26px;
+    }
+    .auth-card p {
+        font-size: 14px;
+    }
+}
+
+.form{
+    width: 100%;
+    text-align: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-card h1{
+    font-size: 38px;
+    padding-bottom: 8px;
+    padding-top: 20px;
+    color: #0064e0;
+}
+
+.auth-card p{
+    margin-bottom: 20px;
+    color: #0064e0;
+    text-decoration: none;
+}
+
+.input-bar{
+    width: 100%;
+    padding: 14px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;   
+}
+
+select{
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;  
+}
+
+.input-bar:focus,select:focus{
+    outline: none;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(0, 100, 224, 0.3);
+}
+
+.form button{
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border:none;
+    background-color: #0064e0;
+    color: white;
+    font-size: 15px;
+    box-shadow: 0 0 5px inset #0064e0;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    transition: all 0.6s ease;
+    cursor: pointer;
+}
+
+.form button:hover {
+    color: #0064e0;
+    background-color: #ffffff;
+}
+
+.login-form {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form h1,.createJob-card h1,.editJob-card h1{
+    padding-bottom: 20px;
+}
+
+.login-form button,.createJob-card button,.editJob-card button{
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border:none;
+    background-color: #0064e0;
+    color: white;
+    font-size: 15px;
+    box-shadow: 0 0 5px inset #0064e0;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    transition: all 0.6s ease;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    color: #0064e0;
+    background-color: #ffffff;
+}
+
+
+.createJob-card,.editJob-card {
+    text-align: center;
+    width: 100%;
+}
+
+.createJob-card button:hover {
+    color: #0064e0;
+    background-color:#ffffff;
+}
+
+.editJob-card button:hover {
+    color: #0064e0;
+    background-color:#ffffff;
+}
