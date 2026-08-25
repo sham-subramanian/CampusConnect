@@ -19,7 +19,7 @@ export default function Register() {
         setLoading(true);
         try {
             const response = await axios.post(
-                "https://campusconnect-em8s.onrender.com/api/auth/register",
+                "https://campusconnect-sm8s.onrender.com/api/auth/register",
                 {
                     name,
                     email,

@@ -17,7 +17,7 @@ export default function Login(){
         setLoading(true);
         try{
         const response = await axios.post(
-            "https://campusconnect-em8s.onrender.com/api/auth/login",
+            "https://campusconnect-sm8s.onrender.com/api/auth/login",
             {
                 email,
                 password

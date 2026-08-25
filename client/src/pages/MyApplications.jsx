@@ -7,7 +7,7 @@ export default function MyApplications() {
             try{
                 const token = localStorage.getItem("token");
                 const response = await axios.get(
-                    "https://campusconnect-em8s.onrender.com/api/applications/my",
+                    "https://campusconnect-sm8s.onrender.com/api/applications/my",
                     {
                         headers:{
                             Authorization:`Bearer ${token}`
